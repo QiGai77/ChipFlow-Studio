@@ -1,9 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowLeft, Cpu, Search, Grid3X3 } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import { ArrowLeft } from "lucide-react";
 import { AppShell } from "@/components/shell/AppShell";
 
 const skills = [
@@ -43,33 +41,33 @@ const skills = [
 export default function MarketPage() {
   return (
     <AppShell>
-      <div className="max-w-[1080px] mx-auto p-6 pt-10">
+      <div className="pt-10">
         <div className="flex items-center gap-3 mb-8">
-          <Link href="/dashboard">
-            <Button variant="ghost" size="icon"><ArrowLeft size={18} /></Button>
+          <Link href="/skills" aria-label="Back to Skills" className="glass grid size-11 place-items-center rounded-full">
+            <ArrowLeft size={18} />
           </Link>
           <div>
-            <h1 className="text-[28px] font-semibold text-[var(--ink)]">Skill 中心</h1>
-            <p className="text-[15px] text-[var(--body)]">23 个内置 Skill，覆盖硬件开发全流程</p>
+            <h1 className="font-serif text-[40px] leading-tight font-semibold">Skill 中心</h1>
+            <p className="text-[15px] text-white/75">23 个内置 Skill，覆盖硬件开发全流程</p>
           </div>
         </div>
 
-        <Input placeholder="搜索 Skill…" className="max-w-[400px] mb-8" />
+        <input placeholder="搜索 Skill…" aria-label="搜索 Skill" className="glass mb-8 h-11 w-full max-w-[400px] px-4 text-[14px] text-white placeholder:text-white/60 outline-none" />
 
         <div className="space-y-8">
           {skills.map((group) => (
             <div key={group.category}>
-              <h2 className="text-[16px] font-semibold text-[var(--ink)] mb-3">{group.category}</h2>
+              <h2 className="text-[13px] font-semibold uppercase tracking-[0.08em] text-white/70 mb-3">{group.category}</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
                 {group.items.map((skill) => (
                   <div
                     key={skill.name}
-                    className="flex items-center gap-3 p-4 rounded-xl bg-white border border-[var(--hairline)] hover:border-[var(--brand-500)]/30 hover:shadow-sm transition-all cursor-pointer"
+                    className="glass flex items-center gap-3 p-4 cursor-pointer transition-transform hover:-translate-y-0.5"
                   >
                     <span className="text-2xl">{skill.icon}</span>
                     <div>
-                      <div className="font-mono text-[14px] font-medium text-[var(--ink)]">{skill.name}</div>
-                      <div className="text-[12px] text-[var(--body)]">{skill.desc}</div>
+                      <div className="font-mono text-[14px] font-medium text-white">{skill.name}</div>
+                      <div className="text-[12px] text-white/70">{skill.desc}</div>
                     </div>
                   </div>
                 ))}
