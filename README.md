@@ -23,11 +23,29 @@ npm run dev
 
 | 路由 | 页面 | 说明 |
 |------|------|------|
-| `/` | 启动页 | 产品介绍、Features、CTA |
-| `/dashboard` | 项目中心 | 项目列表、新建、搜索 |
-| `/flow/:projectId` | Flow 对话 | Claude 风格 AI 聊天工作台 |
-| `/studio/:projectId/:view` | Studio 画布 | VS Code 风格工程编辑 |
-| `/market` | Skill 中心 | 23 个 Skill 目录 |
+| `/` | 首页 | 问候语 + 玻璃输入框 + 建议芯片 + 文件夹式项目卡片；发送即进入 Flow |
+| `/flow/:id` | Flow 对话 | Claude 风格 AI 聊天，右侧 Artifact 预览引脚图，可 Open in Studio |
+| `/studio` | Studio 画布 | VS Code 风格工程编辑，引脚图 + 代码 + 检查器 |
+| `/skills` | Skills | Skill 目录 |
+| `/mcp` | MCP | MCP 服务器管理 |
+| `/docs` | Docs | 文档 |
+| `/market` | Skill 中心 | 旧目录页（已换新样式） |
+
+`/dashboard` 重定向到 `/`，`/studio/:id/:view` 重定向到 `/studio`。
+
+## UI redesign（redesign/cinematic-glass）
+
+夜景玻璃风格：深色星空背景 + 琥珀光环 + 散景粒子，毛玻璃面板，唯一强调色 coral `#e0583e`。全局 ⌘K 命令面板。
+
+| Home | Flow | Studio |
+|---|---|---|
+| ![](doc/screenshots/home_desktop.png) | ![](doc/screenshots/flow_desktop.png) | ![](doc/screenshots/studio_desktop.png) |
+| **Skills** | **MCP** | **Docs** |
+| ![](doc/screenshots/skills_desktop.png) | ![](doc/screenshots/mcp_desktop.png) | ![](doc/screenshots/docs_desktop.png) |
+
+运行：`npm install && npm run dev`，打开 http://localhost:3000 。
+
+字体：Anthropic Sans / Serif 是专有字体，仓库不附带。代码只通过 `@font-face local()` 引用本机已安装的字体；授权字体文件可放 `public/fonts/`（已 gitignore）。未安装时回退 Inter / Source Serif 4 / JetBrains Mono / PingFang SC / Noto Sans SC。
 
 ## MVP 状态
 
