@@ -157,7 +157,7 @@ export default function DocsPage() {
                   ))}
                 </div>
               }
-              lines={["git clone https://github.com/GaiQi-NJUST/ChipFlow-Studio.git", "cd ChipFlow-Studio", `${pm} install`]}
+              lines={["git clone https://github.com/QiGai77/ChipFlow-Studio.git", "cd ChipFlow-Studio", `${pm} install`]}
             />
 
             <aside className={cx(s.alert, s.glass)} role="note">
