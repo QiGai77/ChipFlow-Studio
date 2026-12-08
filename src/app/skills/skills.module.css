@@ -4,7 +4,7 @@
   max-width: 1160px;
   margin: 0 auto;
   padding: 20px 24px 64px;
-  color: #fff;
+  color: var(--ink);
   font-size: 15px;
   line-height: 1.45;
 }
@@ -12,7 +12,7 @@
   background: var(--glass-bg);
   -webkit-backdrop-filter: var(--glass-blur);
   backdrop-filter: var(--glass-blur);
-  box-shadow: var(--glass-hi), 0 10px 30px rgba(0, 0, 0, 0.25);
+  box-shadow: var(--glass-hi), 0 10px 30px rgba(150, 80, 40, 0.09);
   border-radius: 20px;
 }
 .headrow {
@@ -33,7 +33,7 @@
 }
 .sub {
   margin: 10px 0 0;
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(31, 26, 23, 0.8);
   font-size: 16px;
 }
 .actions {
@@ -53,12 +53,12 @@
 .search input {
   all: unset;
   flex: 1;
-  color: #fff;
+  color: var(--ink);
   font-size: 14px;
   min-width: 0;
 }
 .search input::placeholder {
-  color: rgba(255, 255, 255, 0.6);
+  color: rgba(31, 26, 23, 0.6);
 }
 .btn {
   all: unset;
@@ -88,13 +88,13 @@
 .card:focus-visible,
 .seg button:focus-visible,
 .sw:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 .ghost {
-  background: #16120f;
-  color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: #fffaf6;
+  color: var(--ink);
+  border: 1px solid rgba(31, 26, 23, 0.15);
 }
 
 .seg {
@@ -116,20 +116,20 @@
   gap: 8px;
   font-size: 14px;
   font-weight: 500;
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(31, 26, 23, 0.8);
   white-space: nowrap;
 }
 .seg button[aria-selected="true"] {
-  background: #16120f;
-  color: #fff;
+  background: #fffaf6;
+  color: var(--ink);
 }
 .badge {
   font-size: 12px;
   min-width: 22px;
   padding: 1px 7px;
   border-radius: 999px;
-  background: #2a2420;
-  color: #fff;
+  background: rgba(31, 26, 23, 0.08);
+  color: var(--ink);
   text-align: center;
 }
 .seg button[aria-selected="true"] .badge {
@@ -148,7 +148,7 @@
 }
 .stat p {
   margin: 0;
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(31, 26, 23, 0.75);
   font-size: 13px;
 }
 .stat b {
@@ -192,7 +192,7 @@
 }
 .card:hover {
   transform: translateY(-4px);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 18px 40px rgba(0, 0, 0, 0.35);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 18px 40px rgba(150, 80, 40, 0.12);
 }
 @keyframes cardIn {
   to {
@@ -211,7 +211,7 @@
   height: 44px;
   flex: none;
   border-radius: 14px;
-  background: rgba(0, 0, 0, 0.35);
+  background: rgba(31, 26, 23, 0.09);
   display: grid;
   place-items: center;
   font-size: 22px;
@@ -223,7 +223,7 @@
 }
 .card p {
   margin: 4px 0 0;
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(31, 26, 23, 0.8);
   font-size: 14px;
 }
 .tags {
@@ -235,15 +235,15 @@
   font-size: 12px;
   padding: 3px 9px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  color: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(31, 26, 23, 0.13);
+  color: rgba(31, 26, 23, 0.88);
 }
 .meta {
   margin-top: auto;
   display: flex;
   justify-content: space-between;
   font-size: 12px;
-  color: rgba(255, 255, 255, 0.7);
+  color: rgba(31, 26, 23, 0.7);
   border-top: 1px solid var(--line);
   padding-top: 12px;
   font-variant-numeric: tabular-nums;
@@ -266,8 +266,8 @@
   height: 28px;
   box-sizing: border-box;
   border-radius: 999px;
-  background: rgba(0, 0, 0, 0.45);
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(31, 26, 23, 0.11);
+  border: 1px solid rgba(31, 26, 23, 0.15);
   transition: background 0.25s ease;
 }
 .sw::after {
@@ -292,14 +292,14 @@
   grid-column: 1 / -1;
   text-align: center;
   padding: 40px;
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(31, 26, 23, 0.75);
 }
 
 /* detail sheet */
 .scrim {
   position: fixed;
   inset: 0;
-  background: rgba(5, 6, 12, 0.5);
+  background: rgba(120, 70, 40, 0.17);
   z-index: 40;
   opacity: 0;
   pointer-events: none;
@@ -318,8 +318,8 @@
   width: min(440px, calc(100vw - 32px));
   padding: 24px;
   overflow-y: auto;
-  color: #fff;
-  background: rgba(30, 24, 20, 0.6);
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.6);
   transform: translateX(calc(100% + 24px));
   visibility: hidden;
   transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), visibility 0s linear 0.35s;
@@ -349,25 +349,25 @@
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: #16120f;
+  background: #fffaf6;
   font-size: 18px;
 }
 .desc {
-  color: rgba(255, 255, 255, 0.85);
+  color: rgba(31, 26, 23, 0.85);
   margin: 16px 0;
 }
 .label {
   font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.7);
+  color: rgba(31, 26, 23, 0.7);
   margin: 20px 0 8px;
 }
 .md {
   margin: 0;
   padding: 14px 16px;
   border-radius: 14px;
-  background: rgba(0, 0, 0, 0.5);
+  background: #1d1916;
   font: 13px/1.6 var(--font-mono);
   color: #f3ece8;
   white-space: pre-wrap;

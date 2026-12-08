@@ -35,7 +35,7 @@ npm run dev
 
 ## UI redesign（redesign/cinematic-glass）
 
-夜景玻璃风格：深色星空背景 + 琥珀光环 + 散景粒子，毛玻璃面板，唯一强调色 coral `#e0583e`。全局 ⌘K 命令面板。
+浅色玻璃风格：纯净的暖白到浅橙轻微渐变背景（静态，无图片、无粒子），半透明白色毛玻璃面板配深墨色文字，唯一强调色 coral `#e0583e`。全局 ⌘K 命令面板。
 
 | Home | Flow | Studio |
 |---|---|---|

@@ -7,7 +7,7 @@
   flex-direction: column;
   padding: 12px;
   gap: 12px;
-  color: #fff;
+  color: var(--ink);
 }
 .app button {
   font: inherit;
@@ -73,7 +73,7 @@
 }
 .new:hover,
 .sess:hover {
-  background: rgba(255, 255, 255, 0.06) !important;
+  background: rgba(31, 26, 23, 0.03) !important;
 }
 .grp {
   font-size: 12px;
@@ -89,7 +89,7 @@
   padding: 0 12px;
   border-radius: 12px;
   font-size: 14px;
-  color: rgba(255, 255, 255, 0.86);
+  color: rgba(31, 26, 23, 0.86);
   width: 100%;
   text-align: left;
   text-decoration: none;
@@ -98,8 +98,8 @@
   text-overflow: ellipsis;
 }
 .sess.on {
-  background: #2f2723 !important;
-  color: #fff;
+  background: #f4e6dc !important;
+  color: var(--ink);
   box-shadow: inset 2px 0 0 var(--coral);
 }
 .sideNav {
@@ -199,7 +199,7 @@
 }
 .done {
   margin-left: auto;
-  color: #8fe0a6;
+  color: #15803d;
   display: inline-flex;
   gap: 6px;
   align-items: center;
@@ -213,8 +213,8 @@
 .answer code {
   font-family: var(--font-mono);
   font-size: 0.85em;
-  color: #fff;
-  background: #2a2320;
+  color: var(--ink);
+  background: #f4e6dc;
   padding: 1px 5px;
   border-radius: 6px;
 }
@@ -262,7 +262,7 @@
   padding: 0 16px !important;
   border-radius: 999px;
   border: 1px solid var(--coral) !important;
-  color: #fff;
+  color: var(--ink);
   font-size: 14px;
   align-self: flex-start;
 }
@@ -276,7 +276,7 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #fff;
+  background: rgba(31, 26, 23, 0.5);
   animation: bounce 1s infinite;
 }
 .typing span:nth-child(2) {
@@ -315,13 +315,13 @@
   background: none;
   border: 0;
   outline: none;
-  color: #fff;
+  color: var(--ink);
   font: 15px var(--font-sans);
   padding: 0 6px;
   min-height: 44px;
 }
 .comp input::placeholder {
-  color: rgba(255, 255, 255, 0.55);
+  color: rgba(31, 26, 23, 0.6);
 }
 .send {
   width: 44px;
@@ -329,12 +329,13 @@
   border-radius: 50%;
   display: grid;
   place-items: center;
-  border: 1.5px solid rgba(255, 255, 255, 0.4) !important;
+  border: 1.5px solid rgba(31, 26, 23, 0.24) !important;
   transition: background-color 0.2s, border-color 0.2s, transform 0.2s var(--ease);
 }
 .send.on {
   background: var(--coral) !important;
   border-color: var(--coral) !important;
+  color: #fff !important;
 }
 .send.on:active {
   transform: scale(0.94);
@@ -342,7 +343,7 @@
 .hint {
   text-align: center;
   font-size: 12px;
-  color: rgba(255, 255, 255, 0.55);
+  color: rgba(31, 26, 23, 0.6);
   margin: 8px 0 0;
 }
 
@@ -362,7 +363,7 @@
 .art h2 {
   margin: 0;
   font: 600 15px var(--font-sans);
-  color: #fff;
+  color: var(--ink);
   flex: 1;
 }
 .art h2 span {
@@ -423,7 +424,7 @@
 .scrim {
   position: fixed;
   inset: 0;
-  background: rgba(5, 6, 12, 0.5);
+  background: rgba(120, 70, 40, 0.17);
   z-index: 25;
   opacity: 0;
   pointer-events: none;
@@ -472,7 +473,7 @@
     width: min(290px, 82vw);
     transform: translateX(calc(-100% - 16px));
     transition: transform 0.35s var(--ease);
-    background: rgba(30, 24, 20, 0.78);
+    background: rgba(255, 255, 255, 0.86);
   }
   .side.isOpen {
     transform: none;
@@ -487,7 +488,7 @@
     border-radius: 20px 20px 0 0;
     transform: translateY(105%);
     transition: transform 0.4s var(--ease);
-    background: rgba(30, 24, 20, 0.82);
+    background: rgba(255, 255, 255, 0.86);
     padding-bottom: max(16px, env(safe-area-inset-bottom));
   }
   .art.isOpen {
@@ -498,7 +499,7 @@
     width: 40px;
     height: 4px;
     border-radius: 4px;
-    background: rgba(255, 255, 255, 0.35);
+    background: rgba(31, 26, 23, 0.19);
     align-self: center;
     margin-top: -6px;
     flex: none;

@@ -335,8 +335,8 @@ function PinCanvas({
             const it = PIN_INFO[p.name];
             const hot = !!it;
             const isSel = selected === p.name;
-            const fill = hot ? (it.conflict ? "#e0583e" : "#fff") : "rgba(255,255,255,.35)";
-            const lineCol = it?.conflict ? "#e0583e" : "rgba(255,255,255,.55)";
+            const fill = hot ? (it.conflict ? "#e0583e" : "#1f1a17") : "rgba(31,26,23,.3)";
+            const lineCol = it?.conflict ? "#e0583e" : "rgba(31,26,23,.45)";
             return (
               <g key={p.name + p.num}>
                 {p.pill && <path d={p.pill.line} stroke={lineCol} strokeWidth={1.2} fill="none" />}
@@ -351,7 +351,7 @@ function PinCanvas({
                 {p.pill && (
                   <g className={cx(s.pill, s.pin, it?.conflict && s.conflict, isSel && s.sel)} data-pin={p.name}>
                     <rect x={p.pill.x} y={p.pill.y} width={p.pill.w} height={28} rx={14} />
-                    {!it?.conflict && <circle cx={p.pill.x + 14} cy={p.pill.y + 14} r={3} fill="#fff" />}
+                    {!it?.conflict && <circle cx={p.pill.x + 14} cy={p.pill.y + 14} r={3} fill="#e0583e" />}
                     <text x={p.pill.x + (it?.conflict ? 12 : 24)} y={p.pill.y + 18}>
                       {p.pill.text}
                     </text>

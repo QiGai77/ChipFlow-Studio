@@ -7,14 +7,14 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 20px;
-  color: #fff;
+  color: var(--ink);
   font: 400 15px/1.5 var(--font-sans);
 }
 .glass {
   -webkit-backdrop-filter: var(--glass-blur);
   backdrop-filter: var(--glass-blur);
   background: var(--glass-bg);
-  box-shadow: var(--glass-hi), 0 20px 50px rgba(0, 0, 0, 0.25);
+  box-shadow: var(--glass-hi), 0 20px 50px rgba(150, 80, 40, 0.09);
   border: var(--glass-edge);
   border-radius: 20px;
 }
@@ -60,12 +60,12 @@
   opacity: 0.9;
 }
 .ghost {
-  background: rgba(255, 255, 255, 0.08);
-  color: #fff;
+  background: rgba(31, 26, 23, 0.04);
+  color: var(--ink);
   box-shadow: inset 0 0 0 1px var(--line);
 }
 .ghost:hover {
-  background: rgba(255, 255, 255, 0.14);
+  background: rgba(31, 26, 23, 0.08);
 }
 .btn[disabled] {
   cursor: progress;
@@ -125,11 +125,11 @@
 }
 .row:hover,
 .row:focus-visible {
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(31, 26, 23, 0.03);
 }
 .row[aria-expanded="true"],
 .row[aria-expanded="true"] + .detail > td {
-  background: rgba(10, 8, 6, 0.55);
+  background: rgba(255, 255, 255, 0.7);
 }
 .name {
   font-family: var(--font-mono);
@@ -153,8 +153,8 @@
   font-size: 12px;
   padding: 3px 9px;
   border-radius: 999px;
-  background: #17110e;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+  background: #fffaf6;
+  box-shadow: inset 0 0 0 1px rgba(31, 26, 23, 0.1);
 }
 .status {
   display: inline-flex;
@@ -200,7 +200,7 @@
   width: 46px;
   height: 28px;
   border-radius: 999px;
-  background: #3a322d;
+  background: rgba(31, 26, 23, 0.16);
   transition: background 0.2s;
 }
 .switch::after {
@@ -213,7 +213,7 @@
   border-radius: 50%;
   background: #fff;
   transition: transform 0.2s var(--ease-out);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 1px 3px rgba(150, 80, 40, 0.1);
 }
 .switch[aria-checked="true"]::before {
   background: var(--coral);
@@ -253,7 +253,7 @@
   font-size: 12px;
   padding: 6px 11px;
   border-radius: 999px;
-  background: #17110e;
+  background: #fffaf6;
   box-shadow: inset 0 0 0 1px var(--line);
 }
 .test {
@@ -267,10 +267,10 @@
   min-width: 64px;
 }
 .ok {
-  color: var(--color-ok);
+  color: #15803d;
 }
 .bad {
-  color: #ff8a73;
+  color: #c2412b;
 }
 .spin {
   width: 16px;
@@ -317,16 +317,16 @@
 .dialog {
   border: 0;
   padding: 0;
-  color: #fff;
+  color: var(--ink);
   width: min(440px, calc(100vw - 32px));
   margin: auto;
-  background: rgba(30, 24, 20, 0.62);
+  background: rgba(255, 255, 255, 0.6);
 }
 .dialog[open] {
   animation: pop 0.3s var(--ease-out);
 }
 .dialog::backdrop {
-  background: rgba(5, 6, 14, 0.55);
+  background: rgba(120, 70, 40, 0.18);
   backdrop-filter: blur(4px);
   animation: fade 0.3s;
 }
@@ -353,8 +353,8 @@
 }
 .input {
   font: 400 15px var(--font-sans);
-  color: #fff;
-  background: rgba(0, 0, 0, 0.35);
+  color: var(--ink);
+  background: rgba(31, 26, 23, 0.09);
   border: 1px solid var(--line);
   border-radius: 12px;
   min-height: 44px;
@@ -366,7 +366,7 @@
   font-size: 13px;
 }
 .input::placeholder {
-  color: rgba(255, 255, 255, 0.45);
+  color: rgba(31, 26, 23, 0.6);
 }
 .input:focus {
   outline: none;
@@ -390,7 +390,7 @@
   padding: 4px;
   gap: 4px;
   border-radius: 12px;
-  background: rgba(0, 0, 0, 0.35);
+  background: rgba(31, 26, 23, 0.09);
   border: 1px solid var(--line);
 }
 .seg label {
@@ -414,9 +414,9 @@
   transition: background 0.2s, color 0.2s;
 }
 .seg input:checked + span {
-  background: #17110e;
-  color: #fff;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18);
+  background: #fffaf6;
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px rgba(31, 26, 23, 0.1);
 }
 .seg input:focus-visible + span {
   outline: 2px solid var(--coral);
@@ -427,12 +427,12 @@
   gap: 10px;
 }
 .errMsg {
-  color: #ff8a73;
+  color: #c2412b;
   font-size: 13px;
   margin: 0;
 }
 .foot {
-  color: rgba(255, 255, 255, 0.55);
+  color: rgba(31, 26, 23, 0.6);
   font-size: 12px;
   text-align: center;
   padding-top: 8px;
@@ -503,7 +503,7 @@
   }
   .row[aria-expanded="true"] {
     border-radius: 20px 20px 0 0;
-    background: rgba(10, 8, 6, 0.7);
+    background: rgba(255, 255, 255, 0.75);
   }
   .table .row td {
     display: block;
@@ -539,7 +539,7 @@
     padding: 0 16px !important;
     border: 0;
     border-radius: 0 0 20px 20px;
-    background: rgba(10, 8, 6, 0.7) !important;
+    background: rgba(255, 255, 255, 0.75) !important;
   }
   .detailIn {
     padding: 0 0 16px;

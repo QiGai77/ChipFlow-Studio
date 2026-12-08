@@ -6,7 +6,7 @@ export function ChipLogo({ size = 26, className }: { size?: number; className?: 
       <rect x="10" y="10" width="6" height="6" rx="1" fill="#e0583e" />
       <path
         d="M10 2v4M16 2v4M10 20v4M16 20v4M2 10h4M2 16h4M20 10h4M20 16h4"
-        stroke="#fff"
+        stroke="currentColor"
         strokeWidth="1.6"
         strokeLinecap="round"
       />

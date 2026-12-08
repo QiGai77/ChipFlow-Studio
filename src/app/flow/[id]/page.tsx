@@ -43,7 +43,7 @@ export default function FlowPage() {
       aria-expanded={drawer === "side"}
       onClick={() => setDrawer("side")}
     >
-      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="1.6" strokeLinecap="round">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
         <path d="M3 5h14M3 10h14M3 15h14" />
       </svg>
     </button>
@@ -103,7 +103,7 @@ function Sidebar({
   return (
     <aside className={cx(s.side, s.glass, open && s.isOpen)} id="flow-side" aria-label="Chats">
       <Link href="/" className={s.new} onClick={onNavigate}>
-        <svg width="16" height="16" viewBox="0 0 16 16" stroke="#fff" strokeWidth="1.6" strokeLinecap="round">
+        <svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
           <path d="M8 3v10M3 8h10" />
         </svg>
         New chat
@@ -187,13 +187,13 @@ function Chat({ session, onViewArtifact }: { session: Session; onViewArtifact: (
         }}
       >
         <button type="button" className={s.icon} aria-label="Attach">
-          <svg width="18" height="18" viewBox="0 0 18 18" stroke="#fff" strokeWidth="1.6" strokeLinecap="round">
+          <svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
             <path d="M9 3v12M3 9h12" />
           </svg>
         </button>
         <input value={text} onChange={(e) => setText(e.target.value)} type="text" placeholder="Reply…" aria-label="Reply" />
         <button type="submit" className={cx(s.send, text.trim() && s.on)} aria-label="Send">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
             <path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" />
           </svg>
         </button>
@@ -346,7 +346,7 @@ function Artifact({ open, onClose }: { open: boolean; onClose: () => void }) {
           Pinmap <span>· STM32WL55JC</span>
         </h2>
         <button className={cx(s.icon, s.close)} aria-label="Close pinmap" onClick={onClose}>
-          <svg width="16" height="16" viewBox="0 0 16 16" stroke="#fff" strokeWidth="1.6" strokeLinecap="round">
+          <svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
             <path d="m4 4 8 8M12 4l-8 8" />
           </svg>
         </button>

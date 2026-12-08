@@ -1,7 +1,7 @@
 .shell {
   position: relative;
   z-index: 1;
-  color: #fff;
+  color: var(--ink);
   font: 400 15px/1.7 var(--font-sans);
   --head-h: 64px;
 }
@@ -17,7 +17,7 @@
   border: 0;
 }
 .glass {
-  background: rgba(30, 24, 20, 0.5);
+  background: rgba(255, 255, 255, 0.6);
   -webkit-backdrop-filter: var(--glass-blur);
   backdrop-filter: var(--glass-blur);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
@@ -78,16 +78,17 @@
   display: block;
   padding: 7px 12px;
   border-radius: 10px;
-  color: rgba(255, 255, 255, 0.85);
+  color: rgba(31, 26, 23, 0.85);
   font-size: 14px;
 }
 .side li a:hover {
-  background: rgba(255, 255, 255, 0.06);
-  color: #fff;
+  background: rgba(31, 26, 23, 0.03);
+  color: var(--ink);
 }
 .side li a[aria-current] {
-  color: #fff;
-  background: #2b211c;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: inset 0 0 0 1px var(--line);
   font-weight: 500;
 }
 .side li a[aria-current]::before {
@@ -119,10 +120,10 @@
   color: var(--faint);
 }
 .toc a:hover {
-  color: #fff;
+  color: var(--ink);
 }
 .toc a.on {
-  color: #fff;
+  color: var(--ink);
   border-left-color: var(--coral);
 }
 
@@ -146,7 +147,7 @@
 }
 .lead {
   font-size: 18px;
-  color: rgba(255, 255, 255, 0.85);
+  color: rgba(31, 26, 23, 0.85);
   margin: 0 0 8px;
 }
 .article h2 {
@@ -158,7 +159,7 @@
 }
 .article p,
 .article li {
-  color: rgba(255, 255, 255, 0.85);
+  color: rgba(31, 26, 23, 0.85);
   margin: 0;
 }
 .list {
@@ -171,13 +172,13 @@
 }
 .inline {
   font: 13px var(--font-mono);
-  background: #181715;
+  background: rgba(224, 88, 62, 0.08);
   padding: 2px 6px;
   border-radius: 6px;
-  color: #fff;
+  color: #9a3412;
 }
 .article a.link {
-  color: #fff;
+  color: var(--ink);
   text-decoration: underline;
   text-decoration-color: var(--coral);
   text-underline-offset: 3px;
@@ -189,7 +190,8 @@
 .code {
   background: #181715;
   border-radius: 14px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 10px 30px rgba(150, 80, 40, 0.12);
   margin: 14px 0;
   overflow: hidden;
 }
@@ -205,7 +207,7 @@
   min-height: 32px;
   border-radius: 8px;
   font: 13px var(--font-mono);
-  color: var(--faint);
+  color: rgba(255, 255, 255, 0.6);
 }
 .codeBar [role="tab"][aria-selected="true"] {
   color: #fff;
@@ -215,7 +217,7 @@
 .codeLabel {
   padding: 6px 8px;
   font: 12px var(--font-mono);
-  color: var(--faint);
+  color: rgba(255, 255, 255, 0.6);
 }
 .copy {
   margin-left: auto;
@@ -262,7 +264,7 @@
   background: var(--coral);
 }
 .alert strong {
-  color: #fff;
+  color: var(--ink);
 }
 
 .cards {
@@ -283,7 +285,7 @@
 .card h3 {
   font: 600 19px/1.35 var(--font-serif);
   margin: 0 0 4px;
-  color: #fff;
+  color: var(--ink);
 }
 .card h3 span {
   color: var(--coral);
@@ -345,7 +347,7 @@
     max-height: none;
     transform: translateX(calc(-100% - 24px));
     transition: transform 0.25s ease;
-    background: rgba(30, 24, 20, 0.82);
+    background: rgba(255, 255, 255, 0.86);
   }
   .side.open {
     transform: none;
@@ -357,7 +359,7 @@
     position: fixed;
     inset: 0;
     z-index: 45;
-    background: rgba(5, 6, 12, 0.5);
+    background: rgba(120, 70, 40, 0.17);
   }
   .drawerScrim.open {
     display: block;

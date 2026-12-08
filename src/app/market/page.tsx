@@ -48,16 +48,16 @@ export default function MarketPage() {
           </Link>
           <div>
             <h1 className="font-serif text-[40px] leading-tight font-semibold">Skill 中心</h1>
-            <p className="text-[15px] text-white/75">23 个内置 Skill，覆盖硬件开发全流程</p>
+            <p className="text-[15px] text-foreground/70">23 个内置 Skill，覆盖硬件开发全流程</p>
           </div>
         </div>
 
-        <input placeholder="搜索 Skill…" aria-label="搜索 Skill" className="glass mb-8 h-11 w-full max-w-[400px] px-4 text-[14px] text-white placeholder:text-white/60 outline-none" />
+        <input placeholder="搜索 Skill…" aria-label="搜索 Skill" className="glass mb-8 h-11 w-full max-w-[400px] px-4 text-[14px] text-foreground placeholder:text-foreground/55 outline-none" />
 
         <div className="space-y-8">
           {skills.map((group) => (
             <div key={group.category}>
-              <h2 className="text-[13px] font-semibold uppercase tracking-[0.08em] text-white/70 mb-3">{group.category}</h2>
+              <h2 className="text-[13px] font-semibold uppercase tracking-[0.08em] text-foreground/65 mb-3">{group.category}</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
                 {group.items.map((skill) => (
                   <div
@@ -66,8 +66,8 @@ export default function MarketPage() {
                   >
                     <span className="text-2xl">{skill.icon}</span>
                     <div>
-                      <div className="font-mono text-[14px] font-medium text-white">{skill.name}</div>
-                      <div className="text-[12px] text-white/70">{skill.desc}</div>
+                      <div className="font-mono text-[14px] font-medium text-foreground">{skill.name}</div>
+                      <div className="text-[12px] text-foreground/65">{skill.desc}</div>
                     </div>
                   </div>
                 ))}
